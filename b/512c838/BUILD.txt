@@ -1,0 +1,3 @@
+sha=512c8382d5b980c104a1365b4976985d6f746d0f
+ref=step2-touch-save-sound
+built=2026-12-08 10:00 МСК
